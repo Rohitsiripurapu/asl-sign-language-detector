@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤟 Real-Time ASL Sign Language Detector
 
 > A computer vision project I built to recognize American Sign Language (ASL) alphabet letters in real-time using my webcam — trained entirely on my own hand data.
@@ -173,3 +174,7 @@ asl-sign-language-detector/
 Built by **Rohit Kumar Siripurapu**  
 M.S. Computer Science — University of North Texas  
 [LinkedIn](https://linkedin.com/in/rohit-siripurapu-931115237) · [GitHub](https://github.com/Rohitsiripurapu)
+=======
+# asl-sign-language-detector
+Real-time ASL alphabet recognition using MediaPipe hand landmarks + PyTorch MLP — 93.5% accuracy, 60 FPS on GPU. Built from scratch with custom training pipeline.
+>>>>>>> c60045f1345983b1e29db585410b34e2f35f980b
